@@ -20,6 +20,7 @@
  <project name="fdk-aac" path="packages/fdk-aac" revision="fdk-aac-parrot-branch"/>
  <project name="felindra" path="packages/felindra"/>
  <project name="ffmpeg" path="packages/ffmpeg" revision="ffmpeg-6.0-parrot-branch"/>
+ <project name="jetson-ffmpeg" path="packages/jetson-ffmpeg" revision="jetson-ffmpeg-parrot-branch"/>
  <project name="json-c" path="packages/json" revision="json-0.18-parrot-branch"/>
  <project name="libaac" path="packages/libaac"/>
  <project name="libaudio-decode" path="packages/libaudio-decode"/>
@@ -34,6 +35,7 @@
  <project name="libmetadata-thermal" path="packages/libmetadata-thermal"/>
  <project name="libmp4" path="packages/libmp4"/>
  <project name="libmux" path="packages/libmux"/>
+ <project name="libphoto-metadata-defs" path="packages/libphoto-metadata-defs"/>
  <project name="libpomp" path="packages/libpomp"/>
  <project name="librtmp" path="packages/librtmp"/>
  <project name="librtp" path="packages/librtp"/>
